@@ -1,0 +1,18 @@
+{
+  "id": "/play/tempo/de/",
+  "name": "Tapline",
+  "short_name": "Tapline",
+  "lang": "de",
+  "start_url": "/play/tempo/de/",
+  "scope": "/play/tempo/de/",
+  "display": "standalone",
+  "background_color": "#faf7ef",
+  "theme_color": "#faf7ef",
+  "icons": [
+    {
+      "src": "/play/tempo.png",
+      "sizes": "1200x1200",
+      "type": "image/png"
+    }
+  ]
+}

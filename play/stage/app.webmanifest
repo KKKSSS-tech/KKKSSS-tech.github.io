@@ -1,0 +1,18 @@
+{
+  "id": "/play/stage/",
+  "name": "Shadow Post",
+  "short_name": "Shadow Post",
+  "lang": "en",
+  "start_url": "/play/stage/",
+  "scope": "/play/stage/",
+  "display": "standalone",
+  "background_color": "#faf7ef",
+  "theme_color": "#faf7ef",
+  "icons": [
+    {
+      "src": "/play/stage.png",
+      "sizes": "1200x1200",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "/play/rain/de/",
+  "name": "Rain Pals",
+  "short_name": "Rain Pals",
+  "lang": "de",
+  "start_url": "/play/rain/de/",
+  "scope": "/play/rain/de/",
+  "display": "standalone",
+  "background_color": "#faf7ef",
+  "theme_color": "#faf7ef",
+  "icons": [
+    {
+      "src": "/play/rain.png",
+      "sizes": "1200x1200",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "/play/petals/ja/",
+  "name": "Petal Press",
+  "short_name": "Petal Press",
+  "lang": "ja",
+  "start_url": "/play/petals/ja/",
+  "scope": "/play/petals/ja/",
+  "display": "standalone",
+  "background_color": "#faf7ef",
+  "theme_color": "#faf7ef",
+  "icons": [
+    {
+      "src": "/play/petals.png",
+      "sizes": "1200x1200",
+      "type": "image/png"
+    }
+  ]
+}

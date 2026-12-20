@@ -1,0 +1,18 @@
+{
+  "id": "/play/de/",
+  "name": "Fold Studio",
+  "short_name": "Fold Studio",
+  "lang": "de",
+  "start_url": "/play/de/",
+  "scope": "/play/de/",
+  "display": "standalone",
+  "background_color": "#faf7ef",
+  "theme_color": "#faf7ef",
+  "icons": [
+    {
+      "src": "/play/petals.png",
+      "sizes": "1200x1200",
+      "type": "image/png"
+    }
+  ]
+}

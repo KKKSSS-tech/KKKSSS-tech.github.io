@@ -61,8 +61,8 @@ function start(canvas){
     '<label for="width">'+t('Brush','太さ','Pinsel')+'</label><input type="range" id="width" min="2" max="26" value="9"></div>'+
     '<div class="row">'+action('undo',t('Undo','戻す','Zurück'))+action('redo',t('Redo','やり直す','Wiederholen'))+'</div>'+
     '<div class="row">'+action('clear',t('Blank page','白紙にする','Leeres Blatt'))+action('stamp',t('Add a ring','花を重ねる','Ring hinzufügen'))+'</div>'+
-    '<div class="row">'+action('save',t('Save PNG','PNGを保存','PNG speichern'),true)+'</div>'+
-    '<p class="help">'+t('Your drawing stays on this page. Save it before leaving.','絵はこのページの中だけに残ります。離れる前に保存してください。','Dein Bild bleibt nur auf dieser Seite. Speichere es vor dem Verlassen.')+'</p>';
+    '<div class="row">'+action('save',t('Save PNG','PNGを保存','PNG speichern'),true)+action('shareArt',t("Share drawing", "絵を共有", "Bild teilen"))+'</div>'+
+    '<p class="help">'+t("Share a drawing or save it as a PNG.", "絵はそのまま共有するか、PNGで保存できます。", "Teile dein Bild oder speichere es als PNG.")+'</p>';
   const base=document.createElement('canvas');
   base.width=canvas.width; base.height=canvas.height;
   function preview(){
@@ -125,6 +125,28 @@ function start(canvas){
     if(active===e.pointerId){active=null;redraw();}
   };
   $('save').onclick=()=>{redraw();saveImage(canvas,'petal-press');};
+  const share = $('shareArt');
+  const example = new File([], 'petal-press.png', {type: 'image/png'});
+  if (!navigator.share || !navigator.canShare?.({files: [example]})) {
+    share.hidden = true;
+    $('panel').querySelector('.help').textContent = t('Save the PNG before leaving this page.', 'ページを離れる前にPNGで保存してください。', 'Speichere das PNG, bevor du die Seite verlässt.');
+  } else {
+    share.onclick = async () => {
+      if (active !== null) return;
+      share.disabled = true;
+      try {
+        const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
+        if (!blob) throw new Error('PNG unavailable');
+        const file = new File([blob], 'petal-press.png', {type: 'image/png'});
+        await navigator.share({files: [file]});
+        note(t("The drawing is ready to share.", "共有画面を開きました。", "Bild zum Teilen bereit."));
+      } catch (error) {
+        if (error.name !== 'AbortError') note(t("Sharing is unavailable. Save the PNG instead.", "共有できませんでした。PNGで保存してください。", "Teilen nicht möglich. Speichere das Bild als PNG."));
+      } finally {
+        share.disabled = false;
+      }
+    };
+  }
   redraw();
 }
 if($('studio'))start($('studio'));

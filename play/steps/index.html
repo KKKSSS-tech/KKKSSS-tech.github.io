@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Practice at five tempos · Tempo Steps · Fold Studio</title>
+<meta name="description" content="Set a starting speed and a step size. Open each tempo in Tapline, then tick it off when you can play the passage cleanly.">
+<link rel="canonical" href="https://kkksss-tech.github.io/play/steps/">
+<link rel="alternate" hreflang="en" href="https://kkksss-tech.github.io/play/steps/"><link rel="alternate" hreflang="ja" href="https://kkksss-tech.github.io/play/steps/ja/"><link rel="alternate" hreflang="de" href="https://kkksss-tech.github.io/play/steps/de/">
+<meta property="og:url" content="https://kkksss-tech.github.io/play/steps/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Practice at five tempos">
+<meta property="og:description" content="Set a starting speed and a step size. Open each tempo in Tapline, then tick it off when you can play the passage cleanly.">
+<meta property="og:image" content="https://kkksss-tech.github.io/play/steps.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="1200">
+<meta name="theme-color" content="#faf7ef">
+<link rel="icon" href="/play/steps.png">
+<link rel="apple-touch-icon" href="/play/steps.png">
+<link rel="stylesheet" href="/play/studio.css">
+<link rel="stylesheet" href="/play/steps.css">
+</head>
+<body class="steps">
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="/play/" lang="en"><svg aria-hidden="true" width="34" height="32" viewBox="0 0 34 32"><path fill="#146252" d="M0 4l16 8v20L0 23z"/><path fill="#e85b38" d="M18 12L34 4v19l-16 9z"/><path fill="#142d2b" d="M18 1l11 3-11 6z"/></svg>Fold Studio</a><nav aria-label="Language"><a lang="en" hreflang="en" href="/play/steps/" aria-current="page">EN</a><a lang="ja" hreflang="ja" href="/play/steps/ja/">日本語</a><a lang="de" hreflang="de" href="/play/steps/de/">DE</a></nav></header>
+
+<main id="main">
+<section class="practice">
+  <div><a class="backLink" href="/play/">← All tools</a>
+    <h1>Practice at five tempos</h1><p>Set a starting speed and a step size. Open each tempo in Tapline, then tick it off when you can play the passage cleanly.</p>
+    <div class="controls">
+      <div class="row"><label for="startBpm">Starting tempo</label><output for="startBpm" id="startValue">72 BPM</output></div>
+      <input name="bpm" id="startBpm" type="range" min="30" max="224" value="72" autocomplete="off">
+      <div class="row"><label for="increment">BPM per step</label><select name="increment" id="increment" autocomplete="off"><option value="1">+1 BPM</option><option value="2">+2 BPM</option><option value="3">+3 BPM</option><option value="4" selected>+4 BPM</option><option value="5">+5 BPM</option><option value="8">+8 BPM</option><option value="10">+10 BPM</option></select></div>
+      <p class="help">Tapline opens in a new tab.</p>
+    </div>
+  </div>
+  <div class="score">
+    <div class="row"><h2>Practice sheet</h2><span id="printValue">72 — 88 BPM</span></div>
+    <progress id="progress" value="0" max="5" aria-label="Completed"></progress>
+    <p id="progressText" role="status">Completed 0 / 5</p>
+    <ol id="ladder"><li><label><input type="checkbox" autocomplete="off" name="step0"><span>72</span><small>BPM</small></label><a href="/play/tempo/#72-2111" target="_blank" rel="noopener">Open in Tapline ↗</a></li>
+<li><label><input type="checkbox" autocomplete="off" name="step1"><span>76</span><small>BPM</small></label><a href="/play/tempo/#76-2111" target="_blank" rel="noopener">Open in Tapline ↗</a></li>
+<li><label><input type="checkbox" autocomplete="off" name="step2"><span>80</span><small>BPM</small></label><a href="/play/tempo/#80-2111" target="_blank" rel="noopener">Open in Tapline ↗</a></li>
+<li><label><input type="checkbox" autocomplete="off" name="step3"><span>84</span><small>BPM</small></label><a href="/play/tempo/#84-2111" target="_blank" rel="noopener">Open in Tapline ↗</a></li>
+<li><label><input type="checkbox" autocomplete="off" name="step4"><span>88</span><small>BPM</small></label><a href="/play/tempo/#88-2111" target="_blank" rel="noopener">Open in Tapline ↗</a></li>
+</ol>
+    <div class="row"><button class="primary" id="sharePlan" type="button">Copy plan link</button><button id="printPlan" type="button">Print sheet</button></div>
+    <p class="help">The link shares the five tempos. Your check marks stay in this tab. Changing the plan clears them.</p><div id="say" role="status"></div>
+    <noscript>Please turn on JavaScript to play.</noscript>
+  </div>
+</section>
+<aside class="offer">
+  <div><p class="eyeline">For musicians　 /　 A paid iPhone app</p><h2>AngleBeat · $4.99</h2><p>Practise with your score, tuner and metronome together on iPhone.</p></div>
+  <div><a class="buy" href="https://apps.apple.com/us/app/anglebeat/id6811596529" rel="external">View on the App Store　↗</a>
+  <a class="details" href="/duo/hinge-metronome/">About the app</a></div>
+</aside>
+<p class="related"><a id="practiceLink" href="/play/tempo/">Tapline ↗</a><a href="/play/">Fold Studio ↗</a></p>
+</main><script type="module" src="/play/steps.js"></script><footer><a href="/">App directory & support</a><p>Free in your browser. No sign-up or ad tracking. Your work stays in this tab unless you save or share it.</p></footer></body></html>

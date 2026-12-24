@@ -146,3 +146,11 @@ footer a{padding:12px 0;min-width:max-content}
   .intro h1{font-size:34px}
   .lead h1{font-size:38px}
 }
+
+.catalog {margin-top:58px}
+.catalog h2 {font-size:clamp(24px,4vw,36px)}
+.catalog ol {list-style:none;padding:0;margin:16px 0 0;border-top:1px solid var(--ink)}
+.catalog li {display:grid;grid-template-columns:1fr 1.5fr auto;gap:24px;align-items:center;border-bottom:1px solid var(--rule);padding:24px 0}
+.catalog h3 {margin:0;font-size:21px}
+.catalog .buy {text-align:center;min-height:48px}
+@media(max-width:760px){.catalog li {grid-template-columns:1fr;gap:12px}.catalog .buy {justify-self:start}}
